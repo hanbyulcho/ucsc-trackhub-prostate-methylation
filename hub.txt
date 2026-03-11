@@ -1,0 +1,5 @@
+hub CPTAC_Prostate_Methylation
+shortLabel CPTAC methyl
+longLabel CPTAC prostate methylation group-average beta tracks
+genomesFile genomes.txt
+email hanbyul@umich.edu
