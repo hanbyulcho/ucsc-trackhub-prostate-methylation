@@ -1,0 +1,72 @@
+track Driverless
+type bigBed 9
+shortLabel Driverless
+longLabel Driverless methylation
+bigDataUrl Driverless.bb
+visibility dense
+itemRgb On
+
+track ERG
+type bigBed 9
+shortLabel ERG
+longLabel ERG methylation
+bigDataUrl ERG.bb
+visibility dense
+itemRgb On
+
+track ETV
+type bigBed 9
+shortLabel ETV
+longLabel ETV methylation
+bigDataUrl ETV.bb
+visibility dense
+itemRgb On
+
+track FOXA1
+type bigBed 9
+shortLabel FOXA1
+longLabel FOXA1 methylation
+bigDataUrl FOXA1.bb
+visibility dense
+itemRgb On
+
+track Normal
+type bigBed 9
+shortLabel Normal
+longLabel Normal methylation
+bigDataUrl Normal.bb
+visibility dense
+itemRgb On
+
+track No_Tumor
+type bigBed 9
+shortLabel NoTumor
+longLabel No Tumor methylation
+bigDataUrl No_Tumor.bb
+visibility dense
+itemRgb On
+
+track rare
+type bigBed 9
+shortLabel rare
+longLabel rare methylation
+bigDataUrl rare.bb
+visibility dense
+itemRgb On
+
+track rest
+type bigBed 9
+shortLabel rest
+longLabel rest methylation
+bigDataUrl rest.bb
+visibility dense
+itemRgb On
+
+track SPOP
+type bigBed 9
+shortLabel SPOP
+longLabel SPOP methylation
+bigDataUrl SPOP.bb
+visibility dense
+itemRgb On
+
